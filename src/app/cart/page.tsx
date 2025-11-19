@@ -10,7 +10,7 @@ import { useCart } from "../context/CartContext"; // Import the custom hook
 export default function Cart() {
   const { items, updateQty, removeFromCart } = useCart(); // Use items, updateQty, and removeFromCart from context
   const { isSignedIn } = useAuth();
-  console.log(items)
+  // console.log(items)
   // Calculate Subtotal and Total
   const subtotal = items.reduce(
     (total, item) => total + item.price * item.quantity,
